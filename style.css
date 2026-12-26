@@ -1,0 +1,42 @@
+body{
+font-family:Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+padding:30px;
+}
+.box{
+background:white;
+padding:25px;
+width:400px;
+border-radius:10px;
+}
+input{
+width:100%;
+padding:10px;
+margin:6px 0;
+box-sizing:border-box;
+}
+button{
+width:100%;
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+margin-bottom:15px;
+}
+.student{
+background:#eef2ff;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+display:flex;
+justify-content:space-between;
+}
+.delete{
+width:auto;
+background:red;
+margin:0;
+padding:5px 10px;
+}
